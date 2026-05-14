@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        * {
+            font-family: consolas, monospace;
+            text-align: center;
+        }
+        body {
+            background-color: #efe1c6;
+            margin: 20px;
+        }
+        label {
+            display: inline-block;
+            margin-top: 10px;
+        }
+        input[type="text"], input[type="email"], select, textarea {
+            width: 50%;
+            padding: 4px;
+            margin-top: 5px;
+            box-sizing: border-box;
+            border-radius: 1px;
+        }
+        input[type="submit"], input[type="reset"] {
+            padding: 10px 10px;
+            margin-top: 20px;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h2>Encuesta estudiantil Universidad Tecnologica Centro de Bocas del Toro</h2>
+    <form action="procesarform.php" method="POST">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre"><br><br>
+
+        <label for="apellido">Apellido:</label>
+        <input type="text" id="apellido" name="apellido" placeholder="Ingrese su apellido"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Ingrese su email"><br><br>
+
+        <label for="lenguajes">Lenguajes que mas le gustan:</label><br>
+        <input type="checkbox" id="lenguaje1" name="lenguajes" value="php">
+        <label for="lenguaje1">PHP</label>
+        <input type="checkbox" id="lenguaje2" name="lenguajes" value="java">
+        <label for="lenguaje2">Java</label>
+        <input type="checkbox" id="lenguaje3" name="lenguajes" value="C#">
+        <label for="lenguaje3">C#</label>
+        <input type="checkbox" id="lenguaje4" name="lenguajes" value="python">
+        <label for="lenguaje4">Python</label><br>
+
+        <label for="facultad">Facultad:</label>
+        <select id="facultad" name="facultad">
+            <option value="">Seleccione una facultad</option>
+            <option value="facultad1">Facultad de Ingeniería en Sistemass</option>
+            <option value="facultad2">Facultad de Ingeniería Industrial</option>
+            <option value="facultad3">Facultad de Ciencias y Tecnología</option>
+            <option value="facultad4">Facultad de Ingeniería Electrica</option>
+            <option value="facultad5">Facultad de Ingeniería Mecánica</option>
+        </select><br><br>
+
+        <label for="sexo">Sexo:</label>
+        <input type="radio" id="masculino" name="sexo" value="masculino">
+        <label for="masculino">Masculino</label>
+        <input type="radio" id="femenino" name="sexo" value="femenino">
+        <label for="femenino">Femenino</label><br><br>
+
+        <label for="comentarios">Comentarios:</label><br>
+        <textarea id="comentarios" name="comentarios" rows="4" cols="50" placeholder="Ingrese sus comentarios"></textarea><br><br>
+
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpiar">
+
+    </form>
+</body>
+</html>
