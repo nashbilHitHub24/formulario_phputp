@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        * {
+            font-family: consolas, monospace;
+            text-align: center;
+        }
+        body {
+            background-color: #ffcaca;
+            margin: 20px;
+        }
+        label {
+            display: inline-block;
+            margin-top: 10px;
+        }
+        input[type="text"], input[type="email"], select, textarea {
+            width: 50%;
+            padding: 4px;
+            margin-top: 5px;
+            box-sizing: border-box;
+            border-radius: 1px;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Actualizar Información</h1>
+    <form action="actualizar.php" method="post">
+        <label for="id">ID:</label>
+        <input type="text" id="id" name="id" required><br><br>
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+
+        <label for="apellido">Apellido:</label>
+        <input type="text" id="apellido" name="apellido" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="lenguajes">Lenguajes que mas le gustan:</label><br>
+        <input type="checkbox" id="lenguaje1" name="lenguajes[]" value="php">
+        <label for="lenguaje1">PHP</label>
+        <input type="checkbox" id="lenguaje2" name="lenguajes[]" value="java">
+        <label for="lenguaje2">Java</label>
+        <input type="checkbox" id="lenguaje3" name="lenguajes[]" value="C#">
+        <label for="lenguaje3">C#</label>
+        <input type="checkbox" id="lenguaje4" name="lenguajes[]" value="python">
+        <label for="lenguaje4">Python</label><br>
+
+        <label for="facultad">Facultad:</label>
+        <select id="facultad" name="facultad">
+            <option value="">Seleccione una facultad</option>
+            <option value="facultad1">Facultad de Ingeniería en Sistemas</option>
+            <option value="facultad2">Facultad de Ingeniería Industrial</option>
+            <option value="facultad3">Facultad de Ciencias y Tecnología</option>
+            <option value="facultad4">Facultad de Ingeniería Electrica</option>
+            <option value="facultad5">Facultad de Ingeniería Mecánica</option>
+        </select><br><br>
+
+        <label for="sexo">Sexo:</label>
+        <input type="radio" id="masculino" name="sexo" value="masculino">
+        <label for="masculino">Masculino</label>
+        <input type="radio" id="femenino" name="sexo" value="femenino">
+        <label for="femenino">Femenino</label><br><br>
+
+        <label for="comentarios">Comentarios:</label><br>
+        <textarea id="comentarios" name="comentarios" rows="4" cols="50"></textarea><br><br>
+
+        <input type="submit" value="Actualizar">
+    </form>
+</body>
+</html>

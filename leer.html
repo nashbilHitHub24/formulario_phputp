@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        * {
+            font-family: consolas, monospace;
+            text-align: center;
+            align-content: center;
+        }
+        body {
+            background-color: #eb92ff;
+            margin: 20px;
+        }
+        label {
+            display: inline-block;
+            margin-top: 10px;
+        }
+        input[type="text"], input[type="email"], select, textarea {
+            width: 50%;
+            padding: 4px;
+            margin-top: 5px;
+            box-sizing: border-box;
+            border-radius: 1px;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="leer.php" method="post">
+        <label for="id">ID:</label>
+        <input type="text" id="id" name="id" required><br><br>
+        <input type="submit" value="Leer">
+    </form>
+</body>
+</html>

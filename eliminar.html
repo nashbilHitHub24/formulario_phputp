@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        * {
+            font-family: consolas, monospace;
+            text-align: center;
+        }
+        body {
+            background-color: #acffe5;
+            margin: 20px;
+        }
+        form {
+            display: inline-block;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        label {
+            display: inline-block;
+            margin-top: 10px;
+        }
+        input[type="text"], input[type="submit"] {
+            width: 50%;
+            padding: 4px;
+            margin-top: 5px;
+            box-sizing: border-box;
+            border-radius: 1px;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="eliminar.php" method="post">
+        <label for="id">ID:</label>
+        <input type="text" id="id" name="id" required><br><br>
+        <input type="submit" value="Eliminar">
+    </form>
+</body>
+</html>

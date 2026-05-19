@@ -21,7 +21,7 @@
             box-sizing: border-box;
             border-radius: 1px;
         }
-        input[type="submit"], input[type="reset"] {
+        input[type="submit"], input[type="reset"], input[type="button"] {
             padding: 10px 10px;
             margin-top: 20px;
         }
@@ -42,19 +42,19 @@
         <input type="email" id="email" name="email" placeholder="Ingrese su email"><br><br>
 
         <label for="lenguajes">Lenguajes que mas le gustan:</label><br>
-        <input type="checkbox" id="lenguaje1" name="lenguajes" value="php">
+        <input type="checkbox" id="lenguaje1" name="lenguajes[]" value="php">
         <label for="lenguaje1">PHP</label>
-        <input type="checkbox" id="lenguaje2" name="lenguajes" value="java">
+        <input type="checkbox" id="lenguaje2" name="lenguajes[]" value="java">
         <label for="lenguaje2">Java</label>
-        <input type="checkbox" id="lenguaje3" name="lenguajes" value="C#">
+        <input type="checkbox" id="lenguaje3" name="lenguajes[]" value="C#">
         <label for="lenguaje3">C#</label>
-        <input type="checkbox" id="lenguaje4" name="lenguajes" value="python">
+        <input type="checkbox" id="lenguaje4" name="lenguajes[]" value="python">
         <label for="lenguaje4">Python</label><br>
 
         <label for="facultad">Facultad:</label>
         <select id="facultad" name="facultad">
             <option value="">Seleccione una facultad</option>
-            <option value="facultad1">Facultad de Ingeniería en Sistemass</option>
+            <option value="facultad1">Facultad de Ingeniería en Sistemas</option>
             <option value="facultad2">Facultad de Ingeniería Industrial</option>
             <option value="facultad3">Facultad de Ciencias y Tecnología</option>
             <option value="facultad4">Facultad de Ingeniería Electrica</option>
@@ -62,7 +62,7 @@
         </select><br><br>
 
         <label for="sexo">Sexo:</label>
-        <input type="radio" id="masculino" name="sexo" value="masculino">
+        <input type="radio" id="masculino" name="sexo" value="masculino" required>
         <label for="masculino">Masculino</label>
         <input type="radio" id="femenino" name="sexo" value="femenino">
         <label for="femenino">Femenino</label><br><br>
@@ -70,8 +70,11 @@
         <label for="comentarios">Comentarios:</label><br>
         <textarea id="comentarios" name="comentarios" rows="4" cols="50" placeholder="Ingrese sus comentarios"></textarea><br><br>
 
-        <input type="submit" value="Enviar">
+        <input type="submit" value="Crear" >
         <input type="reset" value="Limpiar">
+        <input type="button" value="Actualizar" onclick="location.href='actualizar.html'" >
+        <input type="button" value="Eliminar" onclick="location.href='eliminar.html'">
+        <input type="button" value="Leer" onclick="location.href='leer.html'">
 
     </form>
 </body>
