@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: 127.0.0.1
--- Tiempo de generación: 14-05-2026 a las 04:55:08
+-- Tiempo de generación: 19-05-2026 a las 17:48:08
 -- Versión del servidor: 10.4.32-MariaDB
 -- Versión de PHP: 8.2.12
 
@@ -28,23 +28,24 @@ SET time_zone = "+00:00";
 --
 
 CREATE TABLE `informacion` (
-  `ID` int(11) NOT NULL,
+  `id` int(11) NOT NULL,
   `nombre` varchar(200) DEFAULT NULL,
   `apellido` varchar(200) DEFAULT NULL,
   `email` varchar(200) DEFAULT NULL,
-  `lenguajes` varchar(100) DEFAULT NULL,
-  `facultad` varchar(100) DEFAULT NULL,
-  `sexo` varchar(30) DEFAULT NULL,
-  `comentarios` varchar(100) DEFAULT NULL
+  `lenguajes` varchar(200) DEFAULT NULL,
+  `facultad` varchar(200) DEFAULT NULL,
+  `sexo` varchar(200) DEFAULT NULL,
+  `comentarios` varchar(200) DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
 -- Volcado de datos para la tabla `informacion`
 --
 
-INSERT INTO `informacion` (`ID`, `nombre`, `apellido`, `email`, `lenguajes`, `facultad`, `sexo`, `comentarios`) VALUES
-(1, 'Nashbil', 'Navarro', 'navarronashbil@gmail.com', 'php', 'facultad1', 'masculino', 'Prueba'),
-(2, 'Justino', 'Santiago', 'justinosantiago@gmail.com', 'C#', 'facultad3', 'masculino', 'Prueba2');
+INSERT INTO `informacion` (`id`, `nombre`, `apellido`, `email`, `lenguajes`, `facultad`, `sexo`, `comentarios`) VALUES
+(2, 'Nashbil', 'Navarro', 'navarronashbil@gmail.com', 'php, java', 'facultad4', 'masculino', 'Una vida de pelossssss'),
+(4, 'Mariam', 'Santiago', 'mariamsantiago@gmail.com', 'php, C#', 'facultad3', 'femenino', 'Aprendiendo PHP'),
+(5, 'Angel', 'Sanchez', 'angelsanchez@gmail.com', 'php', 'facultad1', 'masculino', 'Hiii');
 
 --
 -- Índices para tablas volcadas
@@ -54,7 +55,7 @@ INSERT INTO `informacion` (`ID`, `nombre`, `apellido`, `email`, `lenguajes`, `fa
 -- Indices de la tabla `informacion`
 --
 ALTER TABLE `informacion`
-  ADD PRIMARY KEY (`ID`);
+  ADD PRIMARY KEY (`id`);
 
 --
 -- AUTO_INCREMENT de las tablas volcadas
@@ -64,7 +65,7 @@ ALTER TABLE `informacion`
 -- AUTO_INCREMENT de la tabla `informacion`
 --
 ALTER TABLE `informacion`
-  MODIFY `ID` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
